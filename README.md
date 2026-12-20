@@ -1,6 +1,6 @@
 # Groove
 
-Groove is a standalone local music player that runs as a single HTML file in your browser. Pick a folder of audio files, play them locally, and control playback with a built-in player UI. This is not affiliated with Microsoft's past music application.
+Groove is a standalone local music player that runs as a single HTML file in your browser. Pick a folder of audio files, play them locally, and control playback with a built-in player UI.
 
 ## Features
 
@@ -29,7 +29,7 @@ No install, no build step, no backend.
 
 ## Legal / Trademark Notice
 
-Groove is an independent project. It is **not affiliated with, endorsed by, sponsored by, or connected to Spotify** or any other streaming service.
+Groove is an independent project. It is **not affiliated with, endorsed by, sponsored by, or connected to Spotify** or any other streaming service. This is not affiliated with Microsoft's past music application.
 
 - No Spotify name, logo, branding assets, or proprietary code are included in this repository.
 - The UI is a generic music-player layout; do not market this project as a Spotify clone or use third-party trademarks in a confusing way.
