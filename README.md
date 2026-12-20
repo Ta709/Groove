@@ -1,6 +1,6 @@
 # Groove
 
-Groove is a standalone local music player that runs as a single HTML file in your browser. Pick a folder of audio files, play them locally, and control playback with a built-in player UI.
+Groove is a standalone local music player that runs as a single HTML file in your browser. Pick a folder of audio files, play them locally, and control playback with a built-in player UI. This is not affiliated with Microsoft's past music application.
 
 ## Features
 
